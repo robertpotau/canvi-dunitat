@@ -1,10 +1,10 @@
 # Canvi d'Unitat
 
-Joc en català per practicar les **unitats de mesura i els seus canvis** (1r d'ESO): longitud (m), massa (kg), capacitat (L), superfície (m²) i volum (m³).
+> **Què és:** joc d'unitats de mesura per a 1r d'ESO
+> **Estat:** en construcció, publicat · **Versió:** v1.0.0 (2026-12-22)
+> **Web:** https://robertpotau.github.io/games/canvi-dunitat/ · **Repositori:** robertpotau/canvi-dunitat
 
-- **Escales** que mostren com es multiplica o es divideix per 10, 100 o 1 000 a cada pas.
-- **Conversions** directes i **problemes reals** (p. ex. "La Paula vol caminar 1 km, quants metres ha de caminar?").
-- **Modes** (com al CalcuHerois): Clàssic, Contrarellotge, Vides, Repte Progressiu, Boss Fight, Mode Cadena i Duel.
-- XP, rangs, ratxes i trofeus guardats al navegador (localStorage). Sense comptes ni servidor.
-
-Un sol fitxer: obre `index.html`. Afegeix `?selftest` a l'URL per executar l'autotest (comprova milers de preguntes amb aritmètica exacta).
+- 10 taulells (longitud, massa, capacitat, superfície, volum, volum i capacitat, temps, estimació, ordenar, problemes) i 4 reptes (contrarellotge, tres vides, cadena, duel).
+- Fonts a `src/` i nucli compartit a `../_campus`. Construir: `py tools/build.py`. **No editis `index.html` a mà.**
+- Els números es calculen amb text (`shift`, `fmt`, `llegeix`), mai amb decimals de coma flotant. Accepta «1.000», «1 000» i «,5».
+- Progrés: claus `campus.*`. L'XP de la versió antiga (`canvi-dunitat-v1`) es converteix en punts un sol cop (màxim 400); les dades antigues no s'esborren.
