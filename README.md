@@ -8,3 +8,4 @@
 - Fonts a `src/` i nucli compartit a `../_campus`. Construir: `py tools/build.py`. **No editis `index.html` a mà.**
 - Els números es calculen amb text (`shift`, `fmt`, `llegeix`), mai amb decimals de coma flotant. Accepta «1.000», «1 000» i «,5».
 - Progrés: claus `campus.*`. L'XP de la versió antiga (`canvi-dunitat-v1`) es converteix en punts un sol cop (màxim 400); les dades antigues no s'esborren.
+
