@@ -1,18 +1,25 @@
-node_modules/
-apk/
-backups/
-.claude/
-*.log
-*.apk
-__pycache__/
-desktop.ini
-Thumbs.db
-.env*
+# Claus i secrets: MAI al repositori
+.env
+.env.*
 !.env.example
 *.key
 *.pem
+*.p12
 *.jks
 *.keystore
 local.properties
 secrets.*
 credentials.*
+service-account*.json
+
+# Local / eines
+.claude/
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+desktop.ini
+apk/
+backups/
